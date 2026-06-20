@@ -1200,7 +1200,9 @@ function handleTyping(char) {
       advanceWord();
     } else {
       // wrong - shake
-      document.getElementById('sentence-display').style.animation='';
+      const strip=document.getElementById('sentence-display');
+      strip.style.transform='translateX(-4px)';
+      setTimeout(()=>strip.style.transform='',100);
       combo=0;
       typeInput.style.background='rgba(255,60,60,.15)';
       setTimeout(()=>typeInput.style.background='',350);
